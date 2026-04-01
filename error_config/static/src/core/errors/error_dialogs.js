@@ -6,7 +6,7 @@ patch(ErrorDialog.prototype, {
     setup() {
         super.setup();
 
-        const audio = new Audio("/faah_error_sound/static/src/audio/faaah.mp3");
+        const audio = new Audio("/error_config/static/src/audio/faaah.mp3");
         
         // Lo reproducimos inmediatamente al abrirse la ventana
         audio.play().catch(e => {

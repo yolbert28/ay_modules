@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="res_config_settings_view_form_error_config" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.inherit.base.setup</field>
+        <field name="model">res.config.settings</field>
+        <field name="priority" eval="0" />
+        <field name="inherit_id" ref="base.res_config_settings_view_form" />
+        <field name="arch" type="xml">
+            <xpath expr="//form/*[last()]" position="after">
+                <app data-string="Error Settings" string="Error Settings" name="error_settings"
+                    logo="/error_sounds/static/description/settings.png">
+                    <div id="error_sounds">
+                        <block title="Error Sounds" name="error_sounds_setting_container">
+                            <setting id="invite_users_setting">
+                                <widget name='res_config_invite_users' />
+                            </setting>
+                            <setting id="active_user_setting">
+                                <span class="fa fa-lg fa-users" aria-label="Number of active users" />
+                                <field name='active_user_count' class="w-auto ps-3 fw-bold" />
+                                <span class='o_form_label' invisible="active_user_count &gt; 1">
+                                    Active User
+                                </span>
+                                <span class='o_form_label' invisible="active_user_count &lt;= 1">
+                                    Active Users
+                                </span>
+                                <a
+                                    href="https://www.odoo.com/documentation/17.0/applications/general/users.html"
+                                    title="Documentation" class="o_doc_link" target="_blank"></a>
+                                <br />
+                                <button name="%(base.action_res_users)d" icon="oi-arrow-right"
+                                    type="action" string="Manage Users"
+                                    class="btn-link o_web_settings_access_rights" />
+                            </setting>
+                        </block>
+                    </div>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>
