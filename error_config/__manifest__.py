@@ -1,10 +1,14 @@
 {
     "name": "(AY) - Error Config",
-    "version": "17.0.1.1.0",
+    "version": "17.0.1.0.0",
     "category": "Error config",
     "summary": """Configurations for those damn problems.""",
     "author": "Alvin Angulo, Yolbert Torrealba",
-    "depends": ["base"],
+    "contributor": [
+        "https://github.com/yolbert28",
+        "https://github.com/Alvix11",
+    ],
+    "depends": ["base", "base_setup"],
     "data": [
         "views/res_config_setting_views.xml"
     ],
