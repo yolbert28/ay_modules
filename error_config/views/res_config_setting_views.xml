@@ -7,6 +7,21 @@
         <field name="arch" type="xml">
             <xpath expr="//form" position="inside">
                 <app data-string="Error Settings" string="Error Settings" name="error_config">
+                    <block title="Error Sounds" name="error_sounds_setting_container">
+                        <setting id="error_settings" title="Select Sound" help="Choose the sound for errors">
+                            <field name="sound" widget="selection" />
+                        </setting>
+                        <setting id="update_sounds_setting">
+                            <div class="o_form_label">Update sound list</div>
+                            <div class="text-muted">Click to refresh available audio files</div>
+                            <div class="mt16">
+                                <button name="sync_audio_files" 
+                                        type="object" 
+                                        string="Update list" 
+                                        class="btn-primary"/>
+                            </div>
+                        </setting>
+                    </block>
                 </app>
             </xpath>
         </field>
