@@ -1,7 +1,7 @@
 {
     "name": "(AY) - Error Config",
     'post_init_hook': 'post_init_hook',
-    "version": "17.0.1.0.0",
+    "version": "17.0.1.1.0",
     "category": "Error config",
     "summary": """Configurations for those damn problems.""",
     "author": "Alvin Angulo, Yolbert Torrealba",
